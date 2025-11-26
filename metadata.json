@@ -1,0 +1,7 @@
+{
+  "name": "ClayCheck Inventory",
+  "description": "A visual stock control app for potters and crafters. Track clay bodies, glazes, and tools with photo recognition.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
